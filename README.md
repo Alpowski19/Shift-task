@@ -40,9 +40,9 @@ Each trained agent is then evaluated with deterministic actions on 20 episodes t
 
 The target was a mean above -250 for every `full` seed, and all three are well above it.
 
-![Learning curves](results/learning_curves.png)
 
-A few notes on reading these:
+
+
 
 - Mean and std are over the 20 evaluation episodes, not across seeds.
 - Every agent is evaluated on the same 20 start states. That is why the three `full` seeds have almost the same mean: they all converged to a similar controller and face the same starting positions.
